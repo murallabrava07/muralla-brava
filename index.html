@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muralla Brava | Salsa Macha Artesanal en Campeche</title>
+  <meta name="description" content="Salsa macha artesanal hecha en San Francisco de Campeche. Crujiente de chile de árbol, ajo dorado, cacahuate, pepita, ajonjolí y tortilla tostada." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #faf6ef;
+      --bg-paper: #f3ece0;
+      --surface: #ffffff;
+      --ink: #231914;
+      --ink-muted: #5e4d43;
+      --terracotta: #9e2a1c;
+      --terracotta-dark: #7a1e13;
+      --gold: #c2882b;
+      --gold-soft: #f6ebd5;
+      --whatsapp: #1f9d55;
+      --whatsapp-dark: #167a41;
+      --border: #e3d7c5;
+      --radius: 16px;
+      --shadow: 0 12px 30px rgba(35, 25, 20, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--ink);
+      line-height: 1.6;
+      background-image: radial-gradient(rgba(158, 42, 28, 0.04) 1px, transparent 0);
+      background-size: 22px 22px;
+    }
+
+    h1, h2, h3, .brand-font {
+      font-family: 'Fraunces', Georgia, serif;
+      letter-spacing: -0.02em;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 246, 239, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .logo-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--terracotta);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: 'Fraunces', serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      border: 2px solid var(--gold);
+    }
+
+    .logo-text strong {
+      display: block;
+      font-family: 'Fraunces', serif;
+      font-size: 1.2rem;
+      line-height: 1.1;
+    }
+
+    .logo-text span {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--terracotta);
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink-muted);
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--terracotta);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--terracotta);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(158, 42, 28, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--terracotta-dark);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(31, 157, 85, 0.28);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-dark);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--terracotta);
+      color: var(--terracotta);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 52px 0 44px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold-soft);
+      color: #7d5312;
+      border: 1px solid #e4cb9b;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.5vw, 3.35rem);
+      line-height: 1.08;
+      margin-bottom: 18px;
+      color: var(--ink);
+    }
+
+    .hero h1 span {
+      color: var(--terracotta);
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      color: var(--ink-muted);
+      margin-bottom: 28px;
+      max-width: 540px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    /* Jar Showcase Card */
+    .jar-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      position: relative;
+      text-align: center;
+    }
+
+    .jar-ribbon {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: var(--terracotta);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .jar-illustration {
+      width: 210px;
+      height: 230px;
+      margin: 8px auto 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .jar-lid {
+      width: 118px;
+      height: 24px;
+      background: linear-gradient(90deg, #a87422, #e5ba63, #a87422);
+      border-radius: 6px 6px 2px 2px;
+      border: 1.5px solid #7d5312;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+    }
+
+    .jar-neck {
+      width: 108px;
+      height: 12px;
+      background: #8c1d13;
+    }
+
+    .jar-body {
+      width: 144px;
+      height: 168px;
+      background: radial-gradient(circle at 30% 25%, #b82919, #691209 85%);
+      border-radius: 18px 18px 24px 24px;
+      border: 2px solid #4f0d06;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      box-shadow: inset -10px -10px 20px rgba(0, 0, 0, 0.35), 0 12px 22px rgba(105, 18, 9, 0.22);
+    }
+
+    .jar-label {
+      background: var(--bg-cream);
+      border: 1.5px solid var(--gold);
+      border-radius: 8px;
+      padding: 10px 8px;
+      width: 100%;
+      color: var(--ink);
+    }
+
+    .jar-label small {
+      display: block;
+      font-size: 0.56rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      font-weight: 700;
+    }
+
+    .jar-label strong {
+      display: block;
+      font-family: 'Fraunces', serif;
+      font-size: 1.05rem;
+      line-height: 1.05;
+      margin: 4px 0;
+    }
+
+    .jar-label span {
+      display: block;
+      font-size: 0.6rem;
+      color: var(--ink-muted);
+    }
+
+    .spice-meter {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #fdf2f0;
+      color: var(--terracotta);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    /* Sections */
+    section {
+      padding: 44px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 620px;
+      margin: 0 auto 32px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      color: var(--ink-muted);
+    }
+
+    /* Gallery Section */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .photo-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 22px rgba(35, 25, 20, 0.05);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .photo-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: linear-gradient(135deg, var(--bg-paper), var(--gold-soft));
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .photo-frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 2;
+    }
+
+    .photo-fallback {
+      color: var(--ink-muted);
+      font-size: 0.85rem;
+      z-index: 1;
+    }
+
+    .photo-fallback span {
+      display: block;
+      font-size: 2rem;
+      margin-bottom: 6px;
+    }
+
+    .photo-fallback code {
+      display: inline-block;
+      margin-top: 6px;
+      background: rgba(255, 255, 255, 0.8);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      color: var(--terracotta);
+      font-weight: 700;
+    }
+
+    .photo-caption {
+      padding: 16px 18px;
+    }
+
+    .photo-caption h3 {
+      font-size: 1.06rem;
+      margin-bottom: 4px;
+    }
+
+    .photo-caption p {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    /* Ingredients Grid */
+    .ingredients-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .ing-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .ing-icon {
+      font-size: 1.65rem;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .ing-card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 6px;
+    }
+
+    .ing-card p {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    /* Order Configurator */
+    .order-box {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 24px;
+      padding: 34px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .price-tag {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin: 12px 0 6px;
+    }
+
+    .price-tag strong {
+      font-family: 'Fraunces', serif;
+      font-size: 2.5rem;
+      color: var(--terracotta);
+      line-height: 1;
+    }
+
+    .price-tag span {
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .promo-note {
+      display: inline-block;
+      background: var(--gold-soft);
+      color: #7d5312;
+      font-size: 0.83rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .qty-control {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .qty-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1.5px solid var(--border);
+      background: var(--bg-cream);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .qty-btn:hover {
+      border-color: var(--terracotta);
+      color: var(--terracotta);
+    }
+
+    .qty-value {
+      font-family: 'Fraunces', serif;
+      font-size: 1.75rem;
+      font-weight: 800;
+      min-width: 42px;
+      text-align: center;
+    }
+
+    .quick-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .quick-pill {
+      background: var(--bg-paper);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .quick-pill.active, .quick-pill:hover {
+      background: var(--terracotta);
+      color: #fff;
+      border-color: var(--terracotta);
+    }
+
+    .delivery-select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-cream);
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--ink);
+      font-weight: 600;
+      margin-top: 6px;
+    }
+
+    .summary-panel {
+      background: var(--bg-paper);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+    }
+
+    .summary-total {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-top: 1.5px dashed var(--border);
+      padding-top: 14px;
+      margin: 14px 0 18px;
+    }
+
+    .summary-total strong {
+      font-family: 'Fraunces', serif;
+      font-size: 1.85rem;
+      color: var(--ink);
+    }
+
+    .msg-preview {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      margin-bottom: 16px;
+    }
+
+    .copy-feedback {
+      font-size: 0.8rem;
+      color: var(--whatsapp-dark);
+      font-weight: 700;
+      margin-top: 8px;
+      min-height: 1.2em;
+      text-align: center;
+    }
+
+    /* Pairing & Info */
+    .pairing-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .pair-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      text-align: center;
+    }
+
+    .pair-card span {
+      font-size: 1.9rem;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .pair-card h3 {
+      font-size: 1.02rem;
+      margin-bottom: 4px;
+    }
+
+    .pair-card p {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      padding: 18px 22px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      color: var(--ink);
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary::after {
+      content: '+';
+      font-size: 1.35rem;
+      color: var(--terracotta);
+      font-weight: 800;
+      line-height: 1;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item[open] summary::after {
+      content: '−';
+    }
+
+    .faq-answer {
+      padding: 0 22px 18px;
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+      border-top: 1px solid var(--bg-paper);
+      padding-top: 12px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--ink);
+      color: #f3ece0;
+      padding: 36px 0;
+      margin-top: 30px;
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .footer-grid p {
+      font-size: 0.88rem;
+      color: #c9bcab;
+      max-width: 480px;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .order-box {
+        grid-template-columns: 1fr;
+      }
+      .gallery-grid, .ingredients-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .pairing-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .gallery-grid, .ingredients-grid {
+        grid-template-columns: 1fr;
+      }
+      .order-box {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-bar">
+      <a href="#" class="logo-wrap">
+        <div class="logo-badge">MB</div>
+        <div class="logo-text">
+          <strong>Muralla Brava</strong>
+          <span>Campeche · Artesanal</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#galeria">Fotos</a>
+        <a href="#ingredientes">Ingredientes</a>
+        <a href="#pedir">Pedir</a>
+        <a href="#faq">Preguntas</a>
+      </nav>
+
+      <a href="https://wa.me/message/EVZEEQIWXPVRK1" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+        Pedir por WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">🌶️ Hecha en San Francisco de Campeche · Lote Artesanal</div>
+          <h1>El crujiente bravo que <span>transforma cualquier comida.</span></h1>
+          <p>
+            Salsa macha casera elaborada con chile de árbol seleccionado, ajo dorado, tortilla crujiente y un mix generoso de cacahuate, pepita de calabaza y ajonjolí tostado en aceite puro.
+          </p>
+          <div class="hero-actions">
+            <a href="#pedir" class="btn btn-primary">Elegir mis frascos</a>
+            <a href="https://wa.me/message/EVZEEQIWXPVRK1" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              Chat directo en WhatsApp
+            </a>
+          </div>
+          <div class="trust-row">
+            <span>✓ Sin conservadores artificiales</span>
+            <span>✓ Envase de vidrio sellado (100 ml)</span>
+            <span>✓ Dura 6 a 12 meses</span>
+          </div>
+        </div>
+
+        <div class="jar-card">
+          <span class="jar-ribbon">Edición de Lanzamiento</span>
+          <div class="jar-illustration" aria-hidden="true">
+            <div class="jar-lid"></div>
+            <div class="jar-neck"></div>
+            <div class="jar-body">
+              <div class="jar-label">
+                <small>Salsa Macha Artesanal</small>
+                <strong>Muralla<br />Brava</strong>
+                <span>Con semillas y tortilla tostada · 100 ml</span>
+              </div>
+            </div>
+          </div>
+          <div class="spice-meter">🔥 Picor Medio-Alto · Extra Crujiente</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería de Fotos Reales -->
+    <section id="galeria">
+      <div class="container">
+        <div class="section-head">
+          <h2>Así preparamos cada tanda</h2>
+          <p>Producción en lotes pequeños en Campeche, cuidando la frescura de las semillas y el sellado hermético de cada frasco.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="photo-card">
+            <div class="photo-frame">
+              <img src="foto-frascos.jpg" alt="Frascos de vidrio de Salsa Macha Muralla Brava" onerror="this.style.display='none'" />
+              <div class="photo-fallback">
+                <span>🫙</span>
+                Sube tu foto como<br /><code>foto-frascos.jpg</code>
+              </div>
+            </div>
+            <div class="photo-caption">
+              <h3>Envase de vidrio 100 ml</h3>
+              <p>Frasco esterilizado con tapa hermética y etiqueta artesanal listo para tu mesa o regalo.</p>
+            </div>
+          </article>
+
+          <article class="photo-card">
+            <div class="photo-frame">
+              <img src="foto-ingredientes.jpg" alt="Ingredientes reales: chile de árbol, ajonjolí y cacahuates" onerror="this.style.display='none'" />
+              <div class="photo-fallback">
+                <span>🌶️</span>
+                Sube tu foto como<br /><code>foto-ingredientes.jpg</code>
+              </div>
+            </div>
+            <div class="photo-caption">
+              <h3>Insumos seleccionados</h3>
+              <p>Chile de árbol seco, ajonjolí, cacahuate surtido, pepita, ajo fresco y tortilla dorada.</p>
+            </div>
+          </article>
+
+          <article class="photo-card">
+            <div class="photo-frame">
+              <img src="foto-salsa.jpg" alt="Textura crujiente de la salsa macha Muralla Brava" onerror="this.style.display='none'" />
+              <div class="photo-fallback">
+                <span>🥄</span>
+                Sube tu foto como<br /><code>foto-salsa.jpg</code>
+              </div>
+            </div>
+            <div class="photo-caption">
+              <h3>Textura llena de tropezones</h3>
+              <p>Abundantes semillas tostadas cubiertas en aceite puro infusionado con ajo y chile.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ingredientes -->
+    <section id="ingredientes">
+      <div class="container">
+        <div class="section-head">
+          <h2>Seis ingredientes reales, cero rellenos</h2>
+          <p>Cada frasco lleva la proporción exacta entre el picor aromático del chile de árbol y el toque crocante de las semillas tostadas.</p>
+        </div>
+
+        <div class="ingredients-grid">
+          <div class="ing-card">
+            <span class="ing-icon">🌶️</span>
+            <h3>Chile de árbol seco</h3>
+            <p>Tostado al punto exacto para liberar su aroma ahumado y color rojo intenso sin amargar.</p>
+          </div>
+          <div class="ing-card">
+            <span class="ing-icon">🥜</span>
+            <h3>Cacahuate y pepita</h3>
+            <p>Tropezones crujientes de cacahuate salado y semilla de calabaza que dan cuerpo en cada cucharada.</p>
+          </div>
+          <div class="ing-card">
+            <span class="ing-icon">🌾</span>
+            <h3>Ajonjolí tostado</h3>
+            <p>Semillas doradas lentamente que aportan aroma tostado y textura equilibrada.</p>
+          </div>
+          <div class="ing-card">
+            <span class="ing-icon">🧄</span>
+            <h3>Ajo dorado</h3>
+            <p>Láminas fritas hasta quedar crujientes, infusionando todo el aceite con sabor casero.</p>
+          </div>
+          <div class="ing-card">
+            <span class="ing-icon">🌮</span>
+            <h3>Tortilla crujiente</h3>
+            <p>El secreto artesanal que absorbe el sabor del chile y mantiene la textura firme.</p>
+          </div>
+          <div class="ing-card">
+            <span class="ing-icon">🫙</span>
+            <h3>Aceite puro de soya</h3>
+            <p>Conserva naturalmente la salsa fresca de 6 a 12 meses en lugar fresco y seco.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selector de Frascos y Pedido -->
+    <section id="pedir">
+      <div class="container">
+        <div class="section-head">
+          <h2>Arma tu pedido de Muralla Brava</h2>
+          <p>Selecciona cuántos frascos de 100 ml quieres y te llevamos directo a nuestro WhatsApp con tu resumen listo.</p>
+        </div>
+
+        <div class="order-box">
+          <div>
+            <span class="pill" style="margin-bottom: 8px;">Presentación 100 ml · Tapa Hermética</span>
+            <h3>Frasco Muralla Brava</h3>
+            <div class="price-tag">
+              <strong>$100 MXN</strong>
+              <span>por frasco</span>
+            </div>
+            <div class="promo-note">✨ Promo lanzamiento: 2 frascos por $190 MXN (ahorras $10)</div>
+
+            <label style="display:block; font-weight:700; font-size:0.9rem; margin-bottom:8px;">
+              ¿Cuántos frascos deseas?
+            </label>
+            <div class="qty-control">
+              <button type="button" class="qty-btn" id="btnMinus" aria-label="Restar un frasco">−</button>
+              <span class="qty-value" id="qtyDisplay">1</span>
+              <button type="button" class="qty-btn" id="btnPlus" aria-label="Sumar un frasco">+</button>
+            </div>
+
+            <div class="quick-pills">
+              <button type="button" class="quick-pill active" data-qty="1">1 frasco ($100)</button>
+              <button type="button" class="quick-pill" data-qty="2">2 frascos ($190)</button>
+              <button type="button" class="quick-pill" data-qty="4">4 frascos ($380)</button>
+            </div>
+
+            <label for="deliveryZone" style="display:block; font-weight:700; font-size:0.9rem;">
+              Punto de entrega en San Francisco de Campeche:
+            </label>
+            <select id="deliveryZone" class="delivery-select">
+              <option value="Galerías Campeche">Galerías Campeche</option>
+              <option value="Centro Histórico / Malecón">Centro Histórico / Malecón</option>
+              <option value="A convenir por WhatsApp">Punto medio o envío local (a convenir)</option>
+            </select>
+          </div>
+
+          <div class="summary-panel">
+            <h3 style="margin-bottom: 14px;">Resumen de tu pedido</h3>
+            <div class="summary-row">
+              <span>Cantidad</span>
+              <strong id="summaryQty">1 frasco (100 ml)</strong>
+            </div>
+            <div class="summary-row">
+              <span>Descuento promo (pares)</span>
+              <strong id="summaryDiscount">$0 MXN</strong>
+            </div>
+            <div class="summary-row">
+              <span>Entrega</span>
+              <strong id="summaryZone">Galerías Campeche</strong>
+            </div>
+
+            <div class="summary-total">
+              <span>Total a pagar</span>
+              <strong id="summaryTotal">$100 MXN</strong>
+            </div>
+
+            <div class="msg-preview" id="orderTextPreview">
+              Hola Muralla Brava 🌶️, quiero pedir 1 frasco (100 ml) de salsa macha artesanal. Total: $100 MXN. Entrega en: Galerías Campeche.
+            </div>
+
+            <a
+              id="whatsappOrderBtn"
+              href="https://wa.me/message/EVZEEQIWXPVRK1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp"
+              style="width: 100%;"
+            >
+              Continuar pedido en WhatsApp
+            </a>
+            <div class="copy-feedback" id="copyFeedback">
+              Al tocar el botón copiamos tu resumen para que solo lo pegues en el chat.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Con qué acompañarla -->
+    <section id="acompanar">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ideal para ponerle a todo</h2>
+          <p>Una sola cucharadita levanta el sabor de tus platillos favoritos.</p>
+        </div>
+
+        <div class="pairing-grid">
+          <div class="pair-card">
+            <span>🌮</span>
+            <h3>Tacos y Antojitos</h3>
+            <p>Cochinita, carne asada, panuchos, salbutes o quesadillas recién hechas.</p>
+          </div>
+          <div class="pair-card">
+            <span>🦐</span>
+            <h3>Mariscos</h3>
+            <p>Cocteles, aguachiles, pescado frito o camarones al mojo de ajo.</p>
+          </div>
+          <div class="pair-card">
+            <span>🍳</span>
+            <h3>Desayunos</h3>
+            <p>Huevos estrellados, chilaquiles, molletes o aguacate con pan tostado.</p>
+          </div>
+          <div class="pair-card">
+            <span>🍲</span>
+            <h3>Caldos y Carnes</h3>
+            <p>Puchero, pozole, cortes a la parrilla o botanas de fin de semana.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>Preguntas frecuentes</h2>
+          <p>Todo lo que necesitas saber sobre conservación, nivel de picor y entregas en Campeche.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>¿Cuánto tiempo dura el frasco y necesita refrigeración?</summary>
+            <div class="faq-answer">
+              Gracias a que todos los ingredientes van deshidratados y cubiertos en aceite puro, dura entre <strong>6 y 12 meses a temperatura ambiente</strong> en un lugar fresco y lejos del sol directo. No necesita refrigeración (en el refri el aceite se solidifica), pero es muy importante usar siempre una <strong>cuchara limpia y seca</strong> para servir.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Qué tan picosa es la salsa Muralla Brava?</summary>
+            <div class="faq-answer">
+              Tiene un <strong>picor medio-alto</strong> muy disfrutable: pica rico con el chile de árbol tostado, pero el cacahuate, la pepita, el ajonjolí y la tortilla equilibran el sabor para que no solo pique, sino que deje un gusto crujiente y aromático.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Cómo y dónde entregan en San Francisco de Campeche?</summary>
+            <div class="faq-answer">
+              Realizamos entregas personales sin costo extra en puntos medios como <strong>Galerías Campeche</strong> y <strong>Centro Histórico / Malecón</strong>, o coordinamos punto de encuentro y envío local directamente por WhatsApp.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Contiene conservadores artificiales o sellos químicos?</summary>
+            <div class="faq-answer">
+              No. Se elabora de manera 100% artesanal en lotes pequeños con frascos previamente esterilizados, usando únicamente el aceite puro como conservador natural.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong class="brand-font" style="font-size: 1.3rem;">Muralla Brava · Salsa Macha Artesanal</strong>
+        <p style="margin-top: 6px;">
+          Elaborada artesanalmente en San Francisco de Campeche, México. Conservar en lugar fresco y seco; usar siempre cuchara limpia y seca.
+        </p>
+      </div>
+      <div>
+        <a href="https://wa.me/message/EVZEEQIWXPVRK1" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          Escribir por WhatsApp
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const UNIT_PRICE = 100;
+    const PAIR_DISCOUNT = 10;
+    let quantity = 1;
+
+    const qtyDisplay = document.getElementById('qtyDisplay');
+    const summaryQty = document.getElementById('summaryQty');
+    const summaryDiscount = document.getElementById('summaryDiscount');
+    const summaryZone = document.getElementById('summaryZone');
+    const summaryTotal = document.getElementById('summaryTotal');
+    const deliveryZone = document.getElementById('deliveryZone');
+    const orderTextPreview = document.getElementById('orderTextPreview');
+    const whatsappOrderBtn = document.getElementById('whatsappOrderBtn');
+    const copyFeedback = document.getElementById('copyFeedback');
+    const quickPills = document.querySelectorAll('.quick-pill');
+
+    function calculatePricing(qty) {
+      const pairs = Math.floor(qty / 2);
+      const discount = pairs * PAIR_DISCOUNT;
+      const total = qty * UNIT_PRICE - discount;
+      return { discount, total };
+    }
+
+    function updateOrderUI() {
+      const { discount, total } = calculatePricing(quantity);
+      const zone = deliveryZone.value;
+      const jarWord = quantity === 1 ? 'frasco' : 'frascos';
+
+      qtyDisplay.textContent = quantity;
+      summaryQty.textContent = `${quantity} ${jarWord} (100 ml)`;
+      summaryDiscount.textContent = discount > 0 ? `-$${discount} MXN` : '$0 MXN';
+      summaryZone.textContent = zone;
+      summaryTotal.textContent = `$${total} MXN`;
+
+      const message = `Hola Muralla Brava 🌶️, quiero pedir ${quantity} ${jarWord} (100 ml) de salsa macha artesanal. Total: $${total} MXN. Entrega en: ${zone}.`;
+      orderTextPreview.textContent = message;
+
+      quickPills.forEach((pill) => {
+        pill.classList.toggle('active', Number(pill.dataset.qty) === quantity);
+      });
+    }
+
+    document.getElementById('btnMinus').addEventListener('click', () => {
+      if (quantity > 1) {
+        quantity -= 1;
+        updateOrderUI();
+      }
+    });
+
+    document.getElementById('btnPlus').addEventListener('click', () => {
+      if (quantity < 24) {
+        quantity += 1;
+        updateOrderUI();
+      }
+    });
+
+    quickPills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        quantity = Number(pill.dataset.qty);
+        updateOrderUI();
+      });
+    });
+
+    deliveryZone.addEventListener('change', updateOrderUI);
+
+    whatsappOrderBtn.addEventListener('click', () => {
+      const text = orderTextPreview.textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          copyFeedback.textContent = '✓ ¡Resumen copiado! Solo pégalo en el chat de WhatsApp.';
+        }).catch(() => {});
+      }
+    });
+
+    updateOrderUI();
+  </script>
+</body>
+</html>
